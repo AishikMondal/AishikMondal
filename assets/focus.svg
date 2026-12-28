@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 266" role="img" aria-labelledby="title" font-family="ui-monospace, Consolas, monospace"><title id="title">SYSTEM_STATUS</title>
+<defs><linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#081a20"/><stop offset="1" stop-color="#020a0e"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#173d3a" stroke-opacity=".35" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="638" height="264" rx="12" fill="url(#surface)" stroke="#46ffbb"/><rect x="2" y="2" width="636" height="262" rx="11" fill="url(#grid)" stroke="none"/><path d="M2 20V12L12 2H63M577 264h51l10-10v-8" fill="none" stroke="#64e8f7" stroke-width="2"/>
+<text x="22" y="36" fill="#46ffbb" font-size="24" font-weight="700" text-anchor="start">&gt; SYSTEM_STATUS</text>
+<path d="M22 49L618 49" stroke="#25635e" fill="none"/>
+<circle cx="586" cy="26" r="3" fill="none" stroke="#46ffbb"/>
+<circle cx="601" cy="26" r="3" fill="none" stroke="#46ffbb"/>
+<circle cx="616" cy="26" r="3" fill="none" stroke="#46ffbb"/>
+<rect x="24" y="78" width="12" height="12" rx="2" fill="#46ffbb" stroke="none"/>
+<text x="49" y="92" fill="#e5f6f6" font-size="23" font-weight="700" text-anchor="start">Product engineering</text>
+<text x="49" y="120" fill="#9bbfc3" font-size="19" font-weight="400" text-anchor="start">Production web, mobile and backend systems</text>
+<rect x="24" y="142" width="12" height="12" rx="2" fill="#46ffbb" stroke="none"/>
+<text x="49" y="156" fill="#e5f6f6" font-size="23" font-weight="700" text-anchor="start">Applied AI</text>
+<text x="49" y="184" fill="#9bbfc3" font-size="19" font-weight="400" text-anchor="start">AI-assisted workflows and developer tools</text>
+<rect x="24" y="206" width="12" height="12" rx="2" fill="#46ffbb" stroke="none"/>
+<text x="49" y="220" fill="#e5f6f6" font-size="23" font-weight="700" text-anchor="start">Systems design</text>
+<text x="49" y="248" fill="#9bbfc3" font-size="19" font-weight="400" text-anchor="start">Reliability, data models and architecture</text>
+</svg>

@@ -1,205 +1,84 @@
 # Aishik Mondal
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:111827,100:1e293b&text=Aishik%20Mondal&fontColor=f8fafc&fontSize=42&fontAlignY=38&desc=Software%20Engineer%20•%20Product%20Builder%20•%20Applied%20AI&descAlignY=58&animation=fadeIn" alt="Aishik Mondal banner" />
+  <img src="./assets/hero.svg" width="100%" alt="Aishik Mondal. Software engineer and product builder in Kolkata, working across web, mobile, backend, and applied AI." />
 </p>
 
 <p align="center">
-  <strong>Building product-focused web, mobile, and backend systems with a growing focus on reliability, developer tooling, and applied AI.</strong>
+  <a href="https://github.com/AishikMondal">GitHub</a> · <a href="https://www.linkedin.com/in/aishik-mondal-55b849256">LinkedIn</a> · <a href="mailto:mondalaishik2021@gmail.com">Email</a>
 </p>
+
+## GitHub intelligence
 
 <p align="center">
-  <a href="https://github.com/AishikMondal">
-    <img src="https://img.shields.io/badge/GitHub-AishikMondal-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Product%20Engineering-0f172a?style=for-the-badge" alt="Focus" />
-  <img src="https://img.shields.io/badge/Stack-Web%20%C2%B7%20Mobile%20%C2%B7%20Backend-1e293b?style=for-the-badge" alt="Stack" />
+  <img src="./assets/telemetry.svg" width="100%" alt="GitHub commits, pull requests, code reviews, public repositories, stars earned, followers, total calendar contributions, and last update time." />
+  <img src="./assets/calendar.svg" width="100%" alt="Daily GitHub contribution calendar covering the trailing 365 UTC days." />
+  <img src="./assets/isometric.svg" width="390" alt="Isometric contribution calendar. Higher columns indicate more activity relative to the most active day." />
+  <img src="./assets/monthly.svg" width="390" alt="Monthly totals from the contribution calendar, including partial months at the edges." />
+  <img src="./assets/languages.svg" width="390" alt="Language distribution by GitHub-reported bytes across owned public non-fork repositories, with scan coverage." />
+  <img src="./assets/engineering.svg" width="390" alt="Engineering activity radar with raw commits, pull requests, reviews, and issues. The largest observed count sets the chart scale." />
 </p>
 
----
+Activity covers the trailing 365 UTC days as visible to the workflow credential. Repository counts, stars and followers are current GitHub totals. Language percentages measure repository code by byte volume. [Contribution activity](https://github.com/AishikMondal?tab=overview) · [Dashboard refreshes](https://github.com/AishikMondal/AishikMondal/actions/workflows/cyberpunk-dashboard.yml)
 
-## Engineering Control Surface
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│ AISHIK / ENGINEERING SURFACE                                │
-├──────────────────────────────────────────────────────────────┤
-│ BUILD   → product systems                                   │
-│ SHIP    → web · mobile · backend                            │
-│ APPLY   → AI where it adds real product value               │
-│ LEARN   → system design · distributed systems · reliability │
-└──────────────────────────────────────────────────────────────┘
-```
-
-```text
-                         PRODUCT
-                            │
-        ┌───────────────────┼───────────────────┐
-        │                   │                   │
-       WEB                MOBILE             BACKEND
-        │                   │                   │
-   React / Next.js    React Native /       Node.js /
-                        Kotlin             Express
-        │                   │                   │
-        └───────────────────┼───────────────────┘
-                            │
-                     DATA + APPLIED AI
-```
-
----
-
-## GitHub Metrics
+## Technology stack
 
 <p align="center">
-  <img
-    src="./github-metrics.svg"
-    width="100%"
-    alt="Aishik Mondal GitHub Metrics"
-  />
+  <img src="./assets/stack.svg" width="100%" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Python, FastAPI, Supabase, PostgreSQL, MongoDB, Docker, Git, Linux, and Node.js." />
 </p>
+
+## Featured projects
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AishikMondal&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="Aishik GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AishikMondal&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+  <a href="https://github.com/AishikMondal/DataChat"><img src="./assets/project-datachat.svg" width="390" alt="DataChat repository. Natural-language business questions to SQL and visual analytics." /></a>
+  <a href="https://github.com/AishikMondal/MyPiggyBank"><img src="./assets/project-mypiggybank.svg" width="390" alt="RoundUp repository. Gamified savings roundups and monthly spending analytics." /></a>
+  <a href="https://github.com/AishikMondal/courtmate.ai"><img src="./assets/project-courtmate.ai.svg" width="390" alt="CourtMate AI repository. AI-assisted legal case workflows." /></a>
+  <a href="https://fin-seva.vercel.app/"><img src="./assets/finsewa.svg" width="390" alt="FinSEWA live demo. Tax-filing workflows and winner of the Showdown Hackathon." /></a>
+  <a href="https://github.com/AishikMondal/OpsFlow"><img src="./assets/project-opsflow.svg" width="390" alt="OpsFlow repository. Multimodal invoice analysis for small businesses." /></a>
+  <a href="https://github.com/AishikMondal/AMDPROMPTATHON"><img src="./assets/project-amdpromptathon.svg" width="390" alt="NutriLens AI repository. Nutrition insights from food photos." /></a>
 </p>
+
+[DataChat](https://github.com/AishikMondal/DataChat) · [RoundUp](https://github.com/AishikMondal/MyPiggyBank) · [CourtMate AI](https://github.com/AishikMondal/courtmate.ai) · [FinSEWA demo](https://fin-seva.vercel.app/) · [OpsFlow](https://github.com/AishikMondal/OpsFlow) · [NutriLens AI](https://github.com/AishikMondal/AMDPROMPTATHON)
+
+<details>
+<summary>Live project previews</summary>
+
+<a href="https://my-piggy-bank-topaz.vercel.app/"><img src="./assets/roundup-demo.webp" width="390" alt="RoundUp savings app landing page" /></a>
+<a href="https://fin-seva.vercel.app/"><img src="./assets/finsewa-demo.webp" width="390" alt="FinSEWA tax-filing demo showing its interactive salary calculator" /></a>
+
+</details>
+
+## Experience and achievements
 
 <p align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=AishikMondal&theme=transparent&hide_border=true" alt="GitHub streak" />
+  <img src="./assets/experience.svg" width="390" alt="Experience timeline covering Zapygo, GDG RCC, RCCTechz, Yotta Labs India, and IgniteX Club RCCIIT." />
+  <img src="./assets/achievements.svg" width="390" alt="Showdown Hackathon winner at NIT Durgapur and first runner-up at Strat-Edge-X and Leverage." />
 </p>
 
-> Note: language cards show repository language composition, not skill level.
+<details>
+<summary>Experience and awards in text</summary>
 
----
+- **Zapygo** · Software Engineering Intern since July 11, 2026. Contribute to React Native and TypeScript backend features, upload validation, regression testing, and release validation.
+- **GDG RCC** · Cloud and DevOps Lead since November 2026.
+- **RCCTechz** · AI/ML Lead since October 2026. Previously served on the SubCore team as an AI/ML Associate from November 2024 and helped organize a model-training competition.
+- **Yotta Labs India** · Frontend MERN Developer from May to July 2025. Built React and Tailwind interfaces for a job portal.
+- **IgniteX Club RCCIIT** · Former AI/ML Associate. Explored generative AI and worked on internal web platforms.
 
-## Engineering Stack
+- **Winner** · Showdown Hackathon at NIT Durgapur, with FinSEWA.
+- **First runner-up** · Strat-Edge-X at Srijan, Jadavpur University.
+- **First runner-up** · Leverage at The Bhawanipur Education Society College.
+
+</details>
+
+## Education and community
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,postgres,python,fastapi,supabase,kotlin,androidstudio,docker,git,githubactions,gcp" alt="Tech stack icons" />
+  <img src="./assets/education.svg" width="390" alt="RCC Institute of Information Technology, MAKAUT. B.Tech in Computer Science and Engineering, 2024–2028, CGPA 9.15 out of 10." />
+  <img src="./assets/focus.svg" width="390" alt="Engineering focus: product development, applied AI, systems design, and developer tooling." />
 </p>
 
-### Core
+- **NSS UPES** · Student Convenor. Coordinated donation drives and volunteer activities.
+- **Techfest, IIT Bombay** · Campus Ambassador.
+- **Masterhelp** · Scholarship Volunteer.
 
-TypeScript · JavaScript · React · Next.js · Node.js · Express · PostgreSQL · REST APIs
-
-### Application Engineering
-
-React Native · Android · Kotlin · Jetpack Compose
-
-### Used Across Projects
-
-Python · FastAPI · Supabase · Docker · GitHub Actions · Google Cloud
-
-### Currently Deepening
-
-System Design · Distributed Systems · Reliable Mobile Systems · DSA · Operating Systems · Computer Networks
-
----
-
-## Selected Engineering Work
-
-### OpsFlow
-
-**Multimodal AI operations engine for MSMEs**
-
-Turns invoices and operational documents into structured data, business signals, and executable workflows.
-
-**Stack:** Next.js · FastAPI · Python · AI/LLM · SQLite
-**Repo:** [OpsFlow](https://github.com/AishikMondal/OpsFlow)
-
----
-
-### NutriLens AI
-
-**AI-powered nutrition intelligence from food images**
-
-Built around multimodal analysis with a production-oriented web architecture, automated testing, and cloud deployment.
-
-**Stack:** Next.js · TypeScript · Gemini · Docker · Google Cloud · GitHub Actions
-**Repo:** [AMDPROMPTATHON](https://github.com/AishikMondal/AMDPROMPTATHON)
-
----
-
-### RoundUp
-
-**Gamified personal-finance experience designed around smarter saving**
-
-Explores savings automation, financial analytics, secure authentication, and user-scoped data.
-
-**Stack:** Next.js · TypeScript · Supabase · PostgreSQL
-**Repo:** [MyPiggyBank](https://github.com/AishikMondal/MyPiggyBank)
-
----
-
-### DataChat
-
-**Natural language → SQL → insights**
-
-Turns questions about structured data into SQL queries, executes them, and converts the results into visual insights.
-
-```text
-Question → LLM → SQL → Database → Result → Visualization
-```
-
-**Stack:** Python · Streamlit · SQLite · LLM
-**Repo:** [DataChat](https://github.com/AishikMondal/DataChat)
-
----
-
-## Production Engineering
-
-I also work on real application systems involving:
-
-**Frontend · Backend · Mobile · APIs · Databases · Authentication · Notifications · Debugging · Code Review · Deployment**
-
-A lot of my learning comes from solving actual engineering problems:
-
-```text
-bug
- ↓
-root cause
- ↓
-system behavior
- ↓
-safe fix
- ↓
-edge cases
- ↓
-tests
- ↓
-review
- ↓
-better architecture
-```
-
-I care about understanding **why systems fail**, not just patching symptoms.
-
----
-
-## Engineering Principles
-
-```text
-clarity             > unnecessary complexity
-working systems     > impressive-looking demos
-engineering signal  > technology count
-understanding       > memorization
-useful AI           > AI for its own sake
-correctness         > cleverness
-```
-
----
-
-## Current Direction
-
-I’m currently going deeper into:
-
-**Backend Architecture** · **Reliable Mobile Systems** · **System Design** · **Distributed Systems** · **Applied AI** · **Developer Tooling**
-
----
-
-## Connect
-
-If you're building something interesting around software engineering, product systems, or applied AI, feel free to connect.
-
-<p align="center">
-  <strong>Build things. Understand them deeply. Keep improving.</strong>
-</p>
+<sub>Technology marks from <a href="https://simpleicons.org/">Simple Icons</a>.</sub>

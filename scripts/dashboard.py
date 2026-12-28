@@ -236,8 +236,9 @@ def render_summary(snapshot, now):
         x = 22 + (index % 3) * 202
         y = 68 + (index // 3) * 94
         tint = GREEN if index < 3 else CYAN
+        value = count(total)
         body.extend([rect(x, y, 192, 82, BG, LINE, 8), rect(x + 1, y + 14, 3, 48, tint),
-                     label(x + 13, y + 36, count(total), 27, INK, True),
+                     label(x + 13, y + 36, value, min(27, int(265 / len(value))), INK, True),
                      label(x + 13, y + 65, name, 20, tint)])
     body += [
         label(22, 271, f'{count(activity.get("contributions"))} calendar contributions', 22, INK, True),
@@ -296,7 +297,7 @@ def render_calendars(days):
         for day in sorted(days):
             week, _ = chart_position(day, start)
             if month != day.month and week - last_week >= 4 and week <= 51:
-                bodies[0].append(label(61 + week * 10.4, 92, day.strftime('%b'), 15, MUTED))
+                bodies[0].append(label(61 + week * 10.4, 92, day.strftime('%b'), 17, MUTED))
                 last_week, month = week, day.month
         for row, name in [(1, 'Mon'), (3, 'Wed'), (5, 'Fri')]:
             bodies[0].append(label(22, 115 + row * 13, name, 16, MUTED))
@@ -333,9 +334,11 @@ def render_monthly(days):
             height = 96 * n / peak
             if height:
                 body.append(rect(x - 10, 217 - height, 20, height, CYAN, radius=3))
+        value = count(n) if n is None or n < 10000 else f'{n:.1e}'
+        value_size = min(18, int((slot - 5) / (.62 * len(value))))
         body += [label(x, 211 - (96 * n / peak if n is not None else 0),
-                       count(n) if n is None or n < 10000 else f'{n:.1e}', 14, INK, anchor='middle'),
-                 label(x, 242, month, 15, MUTED, anchor='middle')]
+                       value, value_size, INK, anchor='middle'),
+                 label(x, 242, month, 17, MUTED, anchor='middle')]
     body.append(label(22, 274, 'First and latest months can be partial.', 19, MUTED))
     return panel('MONTHLY_ACTIVITY', body, 293)
 

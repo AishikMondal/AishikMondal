@@ -1,0 +1,43 @@
+name: Cyberpunk Profile Dashboard
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cyberpunk-dashboard-main
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    if: github.repository == 'AishikMondal/AishikMondal' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+      - name: Run dashboard regression tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Collect live GitHub data and render SVGs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python3 scripts/dashboard.py
+      - name: Publish generated assets
+        run: |
+          git add -- assets/{telemetry,calendar,isometric,monthly,languages,engineering}.svg assets/project-*.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile dashboard SVGs'
+          if ! git push origin HEAD:main; then
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

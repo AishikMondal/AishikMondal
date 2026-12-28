@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 143" role="img" aria-labelledby="title" font-family="ui-monospace, Consolas, monospace"><title id="title">CourtMate AI</title>
+<defs><linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#081a20"/><stop offset="1" stop-color="#020a0e"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#173d3a" stroke-opacity=".35" fill="none"/></pattern></defs>
+<rect x="1" y="1" width="638" height="141" rx="12" fill="url(#surface)" stroke="#46ffbb"/><rect x="2" y="2" width="636" height="139" rx="11" fill="url(#grid)" stroke="none"/><path d="M2 20V12L12 2H63M577 141h51l10-10v-8" fill="none" stroke="#64e8f7" stroke-width="2"/>
+<path d="M400 150C500 157 552 110 639 67M427 150C523 150 583 98 639 95M458 150C553 145 590 120 639 112" stroke="#64e8f7" opacity=".36" fill="none"/>
+<path d="M28 35l13-8 13 8v15l-13 8-13-8zM28 35l13 8 13-8m-13 8v15" fill="none" stroke="#64e8f7" stroke-width="2"/>
+<text x="69" y="49" fill="#64e8f7" font-size="30" font-weight="700" text-anchor="start">CourtMate AI</text>
+<text x="22" y="82" fill="#e5f6f6" font-size="22" font-weight="400" text-anchor="start">AI-assisted legal case workflows</text>
+<text x="22" y="119" fill="#9bbfc3" font-size="19" font-weight="400" text-anchor="start">React / FastAPI</text>
+<text x="616" y="119" fill="#e5f6f6" font-size="18" font-weight="400" text-anchor="end">Stars 0  /  Forks 0</text>
+</svg>

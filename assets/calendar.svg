@@ -6,7 +6,6 @@
 <circle cx="586" cy="26" r="3" fill="none" stroke="#46ffbb"/>
 <circle cx="601" cy="26" r="3" fill="none" stroke="#46ffbb"/>
 <circle cx="616" cy="26" r="3" fill="none" stroke="#46ffbb"/>
-<polygon points="61.00,119.00 69.00,119.00 69.00,129.00 61.00,129.00" fill="#11262b" stroke="none" opacity="1"/>
 <polygon points="61.00,132.00 69.00,132.00 69.00,142.00 61.00,142.00" fill="#168568" stroke="none" opacity="1"/>
 <polygon points="61.00,145.00 69.00,145.00 69.00,155.00 61.00,155.00" fill="#168568" stroke="none" opacity="1"/>
 <polygon points="61.00,158.00 69.00,158.00 69.00,168.00 61.00,168.00" fill="#11262b" stroke="none" opacity="1"/>
@@ -371,6 +370,7 @@
 <polygon points="591.40,184.00 599.40,184.00 599.40,194.00 591.40,194.00" fill="#168568" stroke="none" opacity="1"/>
 <polygon points="601.80,106.00 609.80,106.00 609.80,116.00 601.80,116.00" fill="#2ac88b" stroke="none" opacity="1"/>
 <polygon points="601.80,119.00 609.80,119.00 609.80,129.00 601.80,129.00" fill="#168568" stroke="none" opacity="1"/>
+<polygon points="601.80,132.00 609.80,132.00 609.80,142.00 601.80,142.00" fill="#168568" stroke="none" opacity="1"/>
 <text x="61.0" y="92" fill="#9bbfc3" font-size="17" font-weight="400" text-anchor="start">Dec</text>
 <text x="102.6" y="92" fill="#9bbfc3" font-size="17" font-weight="400" text-anchor="start">Jan</text>
 <text x="144.2" y="92" fill="#9bbfc3" font-size="17" font-weight="400" text-anchor="start">Feb</text>
@@ -387,5 +387,5 @@
 <text x="22" y="128" fill="#9bbfc3" font-size="16" font-weight="400" text-anchor="start">Mon</text>
 <text x="22" y="154" fill="#9bbfc3" font-size="16" font-weight="400" text-anchor="start">Wed</text>
 <text x="22" y="180" fill="#9bbfc3" font-size="16" font-weight="400" text-anchor="start">Fri</text>
-<text x="22" y="211" fill="#9bbfc3" font-size="19" font-weight="400" text-anchor="start">29 Dec 2025  —  28 Dec 2026</text>
+<text x="22" y="211" fill="#9bbfc3" font-size="19" font-weight="400" text-anchor="start">30 Dec 2025  —  29 Dec 2026</text>
 </svg>

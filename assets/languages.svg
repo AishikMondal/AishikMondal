@@ -9,27 +9,27 @@
 <text x="22" y="81" fill="#9bbfc3" font-size="20" font-weight="400" text-anchor="start">GitHub language bytes  /  46 of 46 repos</text>
 <circle cx="130" cy="197" r="72" fill="none" stroke="#1b343e" stroke-width="27"/>
 <text x="130" y="204" fill="#9bbfc3" font-size="20" font-weight="700" text-anchor="middle">BYTES</text>
-<circle cx="130" cy="197" r="72" fill="none" stroke="#46ffbb" stroke-width="27" stroke-dasharray="198.4976341908972 452.3893421169302" stroke-dashoffset="0" transform="rotate(-90 130 197)"/>
+<circle cx="130" cy="197" r="72" fill="none" stroke="#46ffbb" stroke-width="27" stroke-dasharray="198.49383613066823 452.3893421169302" stroke-dashoffset="0" transform="rotate(-90 130 197)"/>
 <rect x="251" y="108" width="13" height="13" rx="3" fill="#46ffbb" stroke="none"/>
 <text x="278" y="122" fill="#e5f6f6" font-size="21" font-weight="400" text-anchor="start">TypeScript</text>
 <text x="614" y="122" fill="#e5f6f6" font-size="21" font-weight="700" text-anchor="end">43.9%</text>
-<circle cx="130" cy="197" r="72" fill="none" stroke="#64e8f7" stroke-width="27" stroke-dasharray="141.60179841296676 452.3893421169302" stroke-dashoffset="-198.4976341908972" transform="rotate(-90 130 197)"/>
+<circle cx="130" cy="197" r="72" fill="none" stroke="#64e8f7" stroke-width="27" stroke-dasharray="141.59908899952163 452.3893421169302" stroke-dashoffset="-198.49383613066823" transform="rotate(-90 130 197)"/>
 <rect x="251" y="140" width="13" height="13" rx="3" fill="#64e8f7" stroke="none"/>
 <text x="278" y="154" fill="#e5f6f6" font-size="21" font-weight="400" text-anchor="start">JavaScript</text>
 <text x="614" y="154" fill="#e5f6f6" font-size="21" font-weight="700" text-anchor="end">31.3%</text>
-<circle cx="130" cy="197" r="72" fill="none" stroke="#ad88ff" stroke-width="27" stroke-dasharray="75.41438781118923 452.3893421169302" stroke-dashoffset="-340.099432603864" transform="rotate(-90 130 197)"/>
+<circle cx="130" cy="197" r="72" fill="none" stroke="#ad88ff" stroke-width="27" stroke-dasharray="75.42160086230248 452.3893421169302" stroke-dashoffset="-340.0929251301899" transform="rotate(-90 130 197)"/>
 <rect x="251" y="172" width="13" height="13" rx="3" fill="#ad88ff" stroke="none"/>
 <text x="278" y="186" fill="#e5f6f6" font-size="21" font-weight="400" text-anchor="start">Python</text>
 <text x="614" y="186" fill="#e5f6f6" font-size="21" font-weight="700" text-anchor="end">16.7%</text>
-<circle cx="130" cy="197" r="72" fill="none" stroke="#f9d968" stroke-width="27" stroke-dasharray="13.029344720188387 452.3893421169302" stroke-dashoffset="-415.5138204150532" transform="rotate(-90 130 197)"/>
+<circle cx="130" cy="197" r="72" fill="none" stroke="#f9d968" stroke-width="27" stroke-dasharray="13.029095416280088 452.3893421169302" stroke-dashoffset="-415.5145259924924" transform="rotate(-90 130 197)"/>
 <rect x="251" y="204" width="13" height="13" rx="3" fill="#f9d968" stroke="none"/>
 <text x="278" y="218" fill="#e5f6f6" font-size="21" font-weight="400" text-anchor="start">HTML</text>
 <text x="614" y="218" fill="#e5f6f6" font-size="21" font-weight="700" text-anchor="end">2.9%</text>
-<circle cx="130" cy="197" r="72" fill="none" stroke="#ff97cf" stroke-width="27" stroke-dasharray="10.537478494060386 452.3893421169302" stroke-dashoffset="-428.54316513524157" transform="rotate(-90 130 197)"/>
+<circle cx="130" cy="197" r="72" fill="none" stroke="#ff97cf" stroke-width="27" stroke-dasharray="10.537276869602012 452.3893421169302" stroke-dashoffset="-428.5436214087725" transform="rotate(-90 130 197)"/>
 <rect x="251" y="236" width="13" height="13" rx="3" fill="#ff97cf" stroke="none"/>
 <text x="278" y="250" fill="#e5f6f6" font-size="21" font-weight="400" text-anchor="start">CSS</text>
 <text x="614" y="250" fill="#e5f6f6" font-size="21" font-weight="700" text-anchor="end">2.3%</text>
-<circle cx="130" cy="197" r="72" fill="none" stroke="#93aeb4" stroke-width="27" stroke-dasharray="13.308698487628215 452.3893421169302" stroke-dashoffset="-439.08064362930196" transform="rotate(-90 130 197)"/>
+<circle cx="130" cy="197" r="72" fill="none" stroke="#93aeb4" stroke-width="27" stroke-dasharray="13.308443838555789 452.3893421169302" stroke-dashoffset="-439.0808982783745" transform="rotate(-90 130 197)"/>
 <rect x="251" y="268" width="13" height="13" rx="3" fill="#93aeb4" stroke="none"/>
 <text x="278" y="282" fill="#e5f6f6" font-size="21" font-weight="400" text-anchor="start">Other</text>
 <text x="614" y="282" fill="#e5f6f6" font-size="21" font-weight="700" text-anchor="end">2.9%</text>

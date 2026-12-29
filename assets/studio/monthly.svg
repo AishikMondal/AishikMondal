@@ -37,8 +37,8 @@
 <rect x="539.2307692307693" y="159.01980198019803" width="20" height="57.98019801980198" rx="3" fill="#45ff89" stroke="none"/>
 <text x="549.2307692307693" y="153.01980198019803" fill="#e5f6f6" font-size="18" font-weight="400" text-anchor="middle">61</text>
 <text x="549.2307692307693" y="242" fill="#b9c5dc" font-size="17" font-weight="400" text-anchor="middle">Nov</text>
-<rect x="585.0769230769231" y="132.40594059405942" width="20" height="84.5940594059406" rx="3" fill="#45ff89" stroke="none"/>
-<text x="595.0769230769231" y="126.4059405940594" fill="#e5f6f6" font-size="18" font-weight="400" text-anchor="middle">89</text>
+<rect x="585.0769230769231" y="131.45544554455444" width="20" height="85.54455445544555" rx="3" fill="#45ff89" stroke="none"/>
+<text x="595.0769230769231" y="125.45544554455445" fill="#e5f6f6" font-size="18" font-weight="400" text-anchor="middle">90</text>
 <text x="595.0769230769231" y="242" fill="#b9c5dc" font-size="17" font-weight="400" text-anchor="middle">Dec</text>
 <text x="22" y="274" fill="#b9c5dc" font-size="19" font-weight="400" text-anchor="start">First and latest months can be partial.</text>
 </g></svg>
